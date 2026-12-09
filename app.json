@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Xtream Player",
+    "slug": "xtream-player",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "com.example.xtreamplayer",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSAppTransportSecurity": { "NSAllowsArbitraryLoads": true }
+      }
+    },
+    "android": { "package": "com.example.xtreamplayer" },
+    "plugins": [
+      ["expo-build-properties", { "android": { "usesCleartextTraffic": true } }],
+      "expo-video"
+    ]
+  }
+}
